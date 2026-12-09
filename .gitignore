@@ -1,54 +1,21 @@
-# Binaries
-bin/
-*.exe
-*.exe~
-*.dll
-*.so
-*.so.*
-*.dylib
-server
-
-# Testing
-*.test
-*.out
-coverage.txt
-coverage.html
-
-# Environment
-.env
-.env.local
-.env.*.local
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.DS_Store
-
-# Build
-dist/
-build/
-
-# Dependencies
-vendor/
-go.sum
-
-# Logs
 *.log
-logs/
-
-# Database
-*.db
-*.sqlite
-*.sqlite3
-
-# Temporary
-tmp/
-temp/
-*.tmp
-
-# OS
 .DS_Store
+.env
+.env.backup
+.env.production
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.vite
+/.vscode
+/.zed
+/app
+/app.exe
+/bootstrap/ssr
+/node_modules
+/public/build
+/public/hot
+/storage/framework/air
+/storage/framework/air-queue
 Thumbs.db
